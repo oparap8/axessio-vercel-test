@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(api|assets|files|app|login|pages|builder_assets|socket.io)(.*)",
+      "destination": "https://axessio.de/$1$2"
+    }
+  ]
+}
